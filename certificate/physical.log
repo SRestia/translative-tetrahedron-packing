@@ -1,0 +1,12 @@
+zero (4, 4, 4) radius 1/32768
+zero (5, 5, 2) radius 1/16384
+zero (6, 1, 1) radius 1/256
+zero (7, 7, 0) radius 1/1024
+zero (8, 6, 6) radius 1/1024
+zero (8, 8, 8) radius 1/64
+zero (9, 9, 2) radius 1/32
+zero (10, 3, 3) radius 1/512
+zero (10, 10, 4) radius 1/64
+zero (11, 4, 3) radius 1/128
+zero (12, 2, 2) radius 1/256
+EXACT F OK {'interior': 40, 'cut': 9, 'depth': 51, 'split': 3310, 'signed': 3678, 'outside': 56, 'local': 43, 'ordinary': 458, 'trivial': 173}
