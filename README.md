@@ -16,7 +16,7 @@ Both are attained by lattice packings.
 - *Upper bounds for all translative packings.* Dostert, Guzmán, de Oliveira Filho and Vallentin ([arXiv:1510.02331](https://arxiv.org/abs/1510.02331)) obtained about $0.3746$ for the tetrahedron, and Pütz $0.36834$ (quoted in [Dostert's thesis](https://kups.ub.uni-koeln.de/7706/1/Dissertation_MariaDostert.pdf#page=97)). Houlberg ([Zenodo 10.5281/zenodo.25494357](https://doi.org/10.5281/zenodo.25494357), 21 December 2026) obtained $0.367565074$ and $0.918912684$, within about $6\times10^{-4}$ of the values above. The sharp values are $0.367346\ldots$ and $0.918367\ldots$
 - *Not covered.* Packings in which the bodies may rotate, and uniqueness of the optimal packings.
 
-[Paper (PDF)](paper/translative-tetrahedron-packing.pdf) · [Manuscript (Markdown, Chinese)](manuscript/translative-tetrahedron-packing.md) · [Verification record](verification/README.md)
+[Zenodo (DOI 10.5281/zenodo.25513164)](https://doi.org/10.5281/zenodo.25513164) · [Paper (PDF)](paper/translative-tetrahedron-packing.pdf) · [Manuscript (Markdown, Chinese)](manuscript/translative-tetrahedron-packing.md) · [Verification record](verification/README.md)
 
 The manuscript is in Chinese with an English abstract.
 
@@ -60,7 +60,7 @@ In our project this problem is rated **90/120, layer 5-medium**, the mean of thr
 
 ## How to cite
 
-Shuo Zhang, *The densest translative packings of tetrahedra and cuboctahedra*, preprint, version 1.0, Zenodo, 2026. https://github.com/SRestia/translative-tetrahedron-packing
+Shuo Zhang, *The densest translative packings of tetrahedra and cuboctahedra*, preprint, version 1.0, Zenodo, 2026. [doi:10.5281/zenodo.25513164](https://doi.org/10.5281/zenodo.25513164) (all versions: [doi:10.5281/zenodo.25513163](https://doi.org/10.5281/zenodo.25513163)).
 
 ## Building the PDF
 
