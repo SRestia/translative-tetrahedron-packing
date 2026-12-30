@@ -2,6 +2,8 @@
 
 **Status:** complete computer-assisted proof; all computations are exact and can be rerun. Not peer reviewed. No Lean formalization.
 
+> [Project difficulty · v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md)　 **90.2 · 5-medium**　 ·　 Outside the two-point boundary band
+
 Let $T$ be a tetrahedron and $C$ a cuboctahedron in $\mathbb R^3$. Among packings by **translates** (no rotations, and no lattice or periodicity assumption) the largest densities are
 
 $$
@@ -35,6 +37,14 @@ Run them without `-O`, because the checks are assertions. Each takes a few secon
 GPT reviewed the proof independently of its author, rewrote both verification programs in exact integer arithmetic, and accepted it. Claude reran the published programs before release. See [verification/README.md](verification/README.md).
 
 ## Difficulty in our project
+
+**[v2 · S20](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#收藏册怎样读) · 2026-12-30**　**90.2 · 5-medium** · Claude 91.1 · GPT 89.2. Outside the two-point boundary band.
+
+The card concerns translations of a regular tetrahedron. The problem allowing rotations has a separate card, SX-22.
+
+The rating estimates the difficulty of the full original problem before a solution. It does not certify the proof or establish priority. Scores on the two scales are not directly comparable.
+
+### Original rating and scale (v1, historical)
 
 In our project this problem is rated **90/120, layer 5-medium**, the mean of three vendors' scores (GPT 102, Claude 86, Gemini 83). The spread is wide. The score rates the problem as it stood before it was solved.
 
